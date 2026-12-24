@@ -24,6 +24,17 @@ export default function FeatureSection() {
           <FeatureItem key={feature.title} {...feature} />
         ))}
       </ul>
+      <p className="mt-4 border-t border-line/60 pt-3 text-center text-xs text-muted md:text-sm">
+        Designed &amp; developed by{" "}
+        <a
+          href="https://watsongome-portfolio.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-purple underline-offset-4 hover:underline"
+        >
+          Watson Gome
+        </a>
+      </p>
     </footer>
   );
 }

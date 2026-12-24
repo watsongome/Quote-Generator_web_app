@@ -23,3 +23,7 @@ Open http://localhost:3000.
 
     npm run lint
     npm run build
+
+## Author
+
+Designed and developed by [Watson Gome](https://watsongome-portfolio.vercel.app/).

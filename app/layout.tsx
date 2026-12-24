@@ -11,6 +11,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Quote-Generator",
   description: "Get inspired. One quote at a time.",
+  authors: [{ name: "Watson Gome", url: "https://watsongome-portfolio.vercel.app/" }],
+  creator: "Watson Gome",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
