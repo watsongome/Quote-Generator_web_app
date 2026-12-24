@@ -10,16 +10,20 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Quote-Generator",
-  description: "Get inspired. One quote at a time.",
+  title: "Quote-Generator by Watson Gome",
+  description: "Get a random inspirational quote with one click. Free, with no sign-up.",
   authors: [{ name: "Watson Gome", url: "https://watsongome-portfolio.vercel.app/" }],
   creator: "Watson Gome",
+  verification: { google: "McjQPAO7mO2TniPwqUTKw3A8pAty9DmclwTEmRbyZHI" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${inter.variable} antialiased`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
