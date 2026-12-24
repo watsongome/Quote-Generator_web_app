@@ -27,3 +27,7 @@ Open http://localhost:3000.
 ## Author
 
 Designed and developed by [Watson Gome](https://watsongome-portfolio.vercel.app/).
+
+## License
+
+Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md).
