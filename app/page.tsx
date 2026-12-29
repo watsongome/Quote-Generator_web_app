@@ -40,6 +40,9 @@ export default function Home() {
     <div className="flex min-h-dvh flex-col overflow-x-hidden">
       <Header />
       <main className="flex flex-1 flex-col items-center justify-center gap-10 bg-[#6f6fae] bg-[url('/images/mountain-sunset.jpg')] bg-cover bg-center px-5 pb-20 pt-10">
+        <p className="max-w-xl rounded-full bg-white/85 px-5 py-2 text-center text-sm text-navy">
+          Random inspirational, motivational and life quotes, free with one click.
+        </p>
         <QuoteCard quote={quote} isLoading={isLoading} hasError={hasError} onRetry={loadQuote} />
         <GenerateButton isLoading={isLoading} onClick={loadQuote} />
       </main>
